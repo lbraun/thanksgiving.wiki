@@ -7,6 +7,7 @@ Make sure you have the correct ruby version installed. We recommend using [rvm ]
 ### Installing postgres
 Install postgres. If you have hombrew installed, you should be able to run `brew install postgresql`.
 
+### Installing gem dependencies
 Install bundler by running `gem install bundler` from the project directory.
 
 Install all required gems by running `bundle install`.
