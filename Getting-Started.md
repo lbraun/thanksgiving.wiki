@@ -1,0 +1,24 @@
+_Welcome! This is a guide to help new developers set up their local development environment._
+
+## Getting set up
+### Installing ruby
+Make sure you have the correct ruby version installed. We recommend using [rvm ](https://rvm.io/) to manage your ruby versions.
+
+### Installing postgres
+Install postgres. If you have hombrew installed, you should be able to run `brew install postgresql`.
+
+Install bundler by running `gem install bundler` from the project directory.
+
+Install all required gems by running `bundle install`.
+
+
+## Running tests
+```
+rspec spec
+```
+
+
+## Running a local instance
+```
+rails s
+```
