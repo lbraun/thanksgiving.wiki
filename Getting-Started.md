@@ -4,8 +4,12 @@ _Welcome! This is a guide to help new developers set up their local development 
 ### Installing ruby
 Make sure you have the correct ruby version installed. We recommend using [rvm ](https://rvm.io/) to manage your ruby versions.
 
-### Installing postgres
-Install postgres. If you have hombrew installed, you should be able to run `brew install postgresql`.
+### Installing postgresql
+Install postgresql. If you have hombrew installed, you should be able to run `brew install postgresql`. When you have installed it this way you can manually start and stop the postgresql server is using the following commands:
+```
+brew services start postgresql
+brew services stop postgresql
+```
 
 ### Installing gem dependencies
 Install bundler by running `gem install bundler` from the project directory.
