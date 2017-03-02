@@ -25,5 +25,6 @@ rspec spec
 
 ## Running a local instance
 ```
+bundle exec rake db:{create,migrate}
 rails s
 ```
