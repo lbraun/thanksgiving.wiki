@@ -12,7 +12,12 @@ To deploy, run `git push heroku master`.
 
 _See https://devcenter.heroku.com/articles/git#deploying-code for more information._
 
-## Running the a rails console
+## Running migrations
+From the repo run `heroku run rake db:migrate`
+
+_See https://devcenter.heroku.com/articles/getting-started-with-rails4#rake for more information._
+
+## Running a rails console
 From the repo run `heroku run rails console`.
 
 _See https://devcenter.heroku.com/articles/getting-started-with-rails4#console for more information._
